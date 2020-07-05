@@ -4,11 +4,12 @@
 * Heroku
 * personal skill page(show)
 * each skill would have a task
-* global/friend social feed(index)
-* global/friend leader board (sort it by skill)
+* timer for each task/skill
+* user profile
 * follow a person
 * like a skill
+* global/friend social feed(index)
+* global/friend leader board (sort it by skill)
 * search skills or categories
-* user profile
 * email notification
 * read me
