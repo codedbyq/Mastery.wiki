@@ -10,7 +10,8 @@
 * like a skill
 * global/friend social feed(index)
 * global/friend leader board (sort it by skill)
-* Pie chart use of time
+* Pie chart use of time side Widget
+* Calendar side Widget
 * search skills or categories
 * email notification
 * read me
