@@ -1,12 +1,15 @@
-# Work Breakdown
-## Group Members
+
+# Group Members
 * Chris Oney, role
 * Gilbert Bui, role
 * John Lam, role
 * Julie Brock, role
 * Marquis Bentley, role
 
+# Accomplished over the Weekend
+We did all this stuff 
 
+# Work Breakdown
 ## Day 1: 
 * This stuff - **Chris**
 * That stuff - **Gilbert**
