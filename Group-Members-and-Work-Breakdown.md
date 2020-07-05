@@ -7,44 +7,44 @@
 * Marquis Bentley, Front Lead
 
 # Accomplished over the Weekend
-We did all this stuff 
 
 * All members of the team read the MERN tutorials
 * Set up database
 * Wrote proposal and planned work for the week
+* Designed mock ups for each page
 
 # Work Breakdown
 ## Day 1: 
-* This stuff - **Chris**
-* That stuff - **Gilbert**
-* This stuff - **John**
-* That stuff - **Julie**
-* More stuff - **Marquis**
+* Front end User Auth - **Chris**
+* Frontend user component(show) - **Gilbert**
+* Skills Backend - **John**
+* User Auth(passport) - **Julie**
+* Mock ups/ Frontend User Auth - **Marquis**
 
 ## Day 2: 
-* - **Chris**
-* - **Gilbert**
-* - **John**
-* - **Julie**
-* - **Marquis**
+* Front end User Auth - **Chris**
+* Navbar - **Gilbert**
+* Skills Backend - **John**
+* User Auth(passport) - **Julie**
+* Mock ups/ Frontend User Auth - **Marquis**
 
 ## Day 3: 
-* - **Chris**
-* - **Gilbert**
-* - **John**
-* - **Julie**
-* - **Marquis**
+* Backend Task/Timer - **Chris**
+* Heroku - **Gilbert**
+* Frontend Skill form- **John**
+* Backend Task/Timer - **Julie**
+* Frontend skill component - **Marquis**
 
-## Day 4: 
-* - **Chris**
-* - **Gilbert**
-* - **John**
-* - **Julie**
-* - **Marquis**
+## Day 4 - 5: 
+* Backend Leaderboard - **Chris**
+* Backend Social Feed - **Gilbert**
+* Backend follows/likes - **John**
+* Backend follows/likes - **Julie**
+* Frontend Task/Timer - **Marquis**
 
-## Day 5: 
-* - **Chris**
-* - **Gilbert**
-* - **John**
-* - **Julie**
-* - **Marquis**
+## Bonus: 
+* Search
+* Pie chart Widget
+* Calendar Widget
+* Email notification
+
