@@ -1,4 +1,4 @@
-background and overview
+Background and Overview
 
 A website that keeps track of your skills and how much time you have spent on a certain skill. There would be leaderboards, treading skills, customize timers, likes for skills, social feed (friend based, global), keep track time of being productive, and time toward a skill.
 
