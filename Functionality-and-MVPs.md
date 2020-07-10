@@ -3,15 +3,15 @@
 * User Auth
 * Heroku
 * personal skill page(show)
-* each skill would have a task
-* timer for each task/skill
+* tasks associated with skills
+* timer associated with each task and an accumulated timer for skills
 * user profile
-* follow a person
-* like a skill
+* follow features
+* like features
 * global/friend social feed(index)
 * global/friend leader board (sort it by skill)
 * Pie chart use of time side Widget
 * Calendar side Widget
-* search skills or categories
+* search by skills or categories
 * email notification
 * read me
